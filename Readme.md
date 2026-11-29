@@ -258,4 +258,10 @@ The CSV files in `Data/` are the source of truth. To point Power BI to your loca
 
 ---
 
-*Built with ❤️ using Microsoft Power BI · Adventure Works sample dataset*
+# Contact Me
+
+Gamil - [kumawatskshubham1994@gmail.com]
+Phone - [+9166440505]
+LinkedIn - linkedin.com/in/shubham-kumawat-4a6855248
+Github - [adventureWorks]
+ 
